@@ -289,7 +289,6 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayPeridot \
     CarrierConfigOverlayPeridot \
     FrameworkOverlayPeridot \
     LineageSDKOverlayPeridot \
@@ -477,3 +476,9 @@ PRODUCT_COPY_FILES += \
 
 # Vendor
 $(call inherit-product, vendor/xiaomi/peridot/peridot-vendor.mk)
+
+# Xiaomi Camera Port
+$(call inherit-product, device/xiaomi/peridot-miuicamera/device.mk)
+
+# LunarisDolby
+$(call inherit-product, hardware/dolby/dolby.mk)

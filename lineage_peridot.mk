@@ -30,3 +30,18 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Custom ROM Features
+TARGET_INCLUDE_AXFX := false
+PRODUCT_PACKAGES += \
+    LawnchairOxygenMod \
+    SaurabhMessages \
+    AxDialerPrebuilt \
+    AxContactsPrebuilt \
+    LunarisDolby \
+    LMOFreeform
+
+# About Phone Processor & Camera Specs (POCO F6)
+AXION_PROCESSOR := Snapdragon_8s_Gen_3
+PRODUCT_PRODUCT_PROPERTIES += \
+ \

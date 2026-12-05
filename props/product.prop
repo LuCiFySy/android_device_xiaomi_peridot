@@ -26,3 +26,5 @@ bluetooth.profile.vcp.controller.enabled=false
 
 # Media
 media.stagefright.audio.deep=true
+persist.sys.device_camera_info_rear=50,8
+persist.sys.device_camera_info_front=20
